@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Рассчёт стоимости</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <button class="button">click me</button>
+    <div class="mebel__wrapper">
+      <h2 class="mebel__title">Калькулятор раскроя</h2>
+      <div class="inputs">
+        <h3 class="inputs__title">Создать лист</h3>
+        <div class="inputs__wrapper">
+          <div class="inputs__header">
+            <p class="inputs__name">Ширина (мм)</p>
+            <p class="inputs__name">Длина (мм)</p>
+            <p class="inputs__name">Количество</p>
+            <p class="inputs__name">Материал</p>
+            <p class="inputs__name">Добавить деталь</p>
+          </div>
+          <div class="inputs__content">
+            <input
+              class="inputs__input inputs__width"
+              type="number"
+              placeholder="например: 1920"
+            />
+            <input
+              class="inputs__input inputs__length"
+              type="numer"
+              placeholder="например: 420"
+            />
+            <input
+              class="inputs__input inputs__count"
+              type="number"
+              placeholder="например: 7"
+            />
+            <select name="material" id="material">
+              <option value="Обычный">Обычный</option>
+              <option value="Премиум">Премиум</option>
+              <option value="Люкс">Люкс</option>
+            </select>
+            <button class="inputs__submit" type="button">Создать</button>
+          </div>
+        </div>
+      </div>
+      <div class="table">
+        <div class="table__header">
+          <p class="table__name">Ширина(мм)</p>
+          <p class="table__name">Длина(мм)</p>
+          <p class="table__name">Количество</p>
+          <p class="table__name">Материал</p>
+          <p class="table__name">Итого</p>
+        </div>
+        <div class="table__results">
+          <div class="table__result"></div>
+        </div>
+      </div>
+      <div class="total__price">Итого: <span class="total"></span></div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
